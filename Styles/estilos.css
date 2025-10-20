@@ -1,0 +1,29 @@
+.colorUno{ 
+    background-color: #8bc0f5;
+
+}
+
+.colorDos{
+    background-color: #69baa5;
+
+}
+
+.colorTres{
+    background-color: #c6fcec;
+
+}
+
+
+.fuente{
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: 400px;
+  font-style: normal;
+}
+
+.fondo{
+    background-image: url(../img/Fondo.jpg);
+    background-size: cover;
+    background-position: top center;
+    background-attachment: fixed;
+    padding: 25%;
+}
